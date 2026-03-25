@@ -1,55 +1,48 @@
-# BlackRoad-Communication
+<!-- BlackRoad SEO Enhanced -->
 
-© 2026 BlackRoad OS, Inc. All rights reserved.
+# BlackRoad Communication
 
-## PRIVATE REPOSITORY
+> Part of **[BlackRoad OS](https://blackroad.io)** — Sovereign Computing for Everyone
 
-Internal communication hub for BlackRoad OS team.
+[![BlackRoad OS](https://img.shields.io/badge/BlackRoad-OS-ff1d6c?style=for-the-badge)](https://blackroad.io)
+[![BlackRoad OS](https://img.shields.io/badge/Org-BlackRoad-OS-2979ff?style=for-the-badge)](https://github.com/BlackRoad-OS)
+[![License](https://img.shields.io/badge/License-Proprietary-f5a623?style=for-the-badge)](LICENSE)
 
-## Purpose
+**BlackRoad Communication** is part of the **BlackRoad OS** ecosystem — a sovereign, distributed operating system built on edge computing, local AI, and mesh networking by **BlackRoad OS, Inc.**
 
-This repository serves as the central communication and coordination point:
-- Team announcements
-- Decision records (ADRs)
-- Meeting notes
-- Project updates
-- RFC (Request for Comments) proposals
-- Cross-repo coordination
+## About BlackRoad OS
 
-## Contents
+BlackRoad OS is a sovereign computing platform that runs AI locally on your own hardware. No cloud dependencies. No API keys. No surveillance. Built by [BlackRoad OS, Inc.](https://github.com/BlackRoad-OS-Inc), a Delaware C-Corp founded in 2025.
 
-- `announcements/` - Company-wide announcements
-- `decisions/` - Architecture Decision Records (ADRs)
-- `meetings/` - Meeting notes and agendas
-- `rfcs/` - Request for Comments proposals
-- `updates/` - Weekly/monthly project updates
-- `coordination/` - Cross-team coordination docs
-- `templates/` - Communication templates
+### Key Features
+- **Local AI** — Run LLMs on Raspberry Pi, Hailo-8, and commodity hardware
+- **Mesh Networking** — WireGuard VPN, NATS pub/sub, peer-to-peer communication
+- **Edge Computing** — 52 TOPS of AI acceleration across a Pi fleet
+- **Self-Hosted Everything** — Git, DNS, storage, CI/CD, chat — all sovereign
+- **Zero Cloud Dependencies** — Your data stays on your hardware
 
-## Usage
+### The BlackRoad Ecosystem
+| Organization | Focus |
+|---|---|
+| [BlackRoad OS](https://github.com/BlackRoad-OS) | Core platform and applications |
+| [BlackRoad OS, Inc.](https://github.com/BlackRoad-OS-Inc) | Corporate and enterprise |
+| [BlackRoad AI](https://github.com/BlackRoad-AI) | Artificial intelligence and ML |
+| [BlackRoad Hardware](https://github.com/BlackRoad-Hardware) | Edge hardware and IoT |
+| [BlackRoad Security](https://github.com/BlackRoad-Security) | Cybersecurity and auditing |
+| [BlackRoad Quantum](https://github.com/BlackRoad-Quantum) | Quantum computing research |
+| [BlackRoad Agents](https://github.com/BlackRoad-Agents) | Autonomous AI agents |
+| [BlackRoad Network](https://github.com/BlackRoad-Network) | Mesh and distributed networking |
+| [BlackRoad Education](https://github.com/BlackRoad-Education) | Learning and tutoring platforms |
+| [BlackRoad Labs](https://github.com/BlackRoad-Labs) | Research and experiments |
+| [BlackRoad Cloud](https://github.com/BlackRoad-Cloud) | Self-hosted cloud infrastructure |
+| [BlackRoad Forge](https://github.com/BlackRoad-Forge) | Developer tools and utilities |
 
-This is a documentation-only repository. No code should live here.
+### Links
+- **Website**: [blackroad.io](https://blackroad.io)
+- **Documentation**: [docs.blackroad.io](https://docs.blackroad.io)
+- **Chat**: [chat.blackroad.io](https://chat.blackroad.io)
+- **Search**: [search.blackroad.io](https://search.blackroad.io)
 
-### Creating an ADR
+---
 
-```bash
-cp templates/adr-template.md decisions/YYYYMMDD-title.md
-```
 
-### Proposing an RFC
-
-```bash
-cp templates/rfc-template.md rfcs/YYYYMMDD-title.md
-```
-
-## Guidelines
-
-- Keep it concise and actionable
-- Use markdown for all documents
-- Date-prefix files: YYYYMMDD-title.md
-- Tag stakeholders with @mentions
-- Link to relevant GitHub issues/PRs
-
-## License
-
-See [LICENSE](./LICENSE) - Internal use only
